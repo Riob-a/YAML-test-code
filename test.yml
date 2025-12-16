@@ -1,0 +1,44 @@
+books:
+  - id: 1
+    title: The Hunger Games
+    category: action
+    description: > 
+      whatever description
+      about Hunger Games
+    picture: random url
+    price: 2000
+  
+  - id: 2
+    title: The Lord of the Rings
+    category: fantasy
+    description: | 
+      random description 
+      about hobbits and stuff
+    picture: random url
+    price: 3000
+
+  - id: 3
+    title: The Hobbit
+    category: 
+      - fantasy
+      - action
+    description: random description
+    picture: random url
+    price: 4000
+
+MyShelf:
+  - id: 9
+    title: Son of Fate
+    category: 
+      - action
+      - drama
+    description: random description
+    picture: random url
+    price: 5000
+
+  - id: 10
+    title: Oliver Twist
+    category: drama
+    description: random description
+    picture: random url
+    price: 1000
